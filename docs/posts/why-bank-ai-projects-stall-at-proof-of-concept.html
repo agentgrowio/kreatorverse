@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why Bank AI Projects Stall at Proof of Concept — Kreatorverse</title>
+  <meta name="description" content="Most bank AI pilots stall on integration and compliance, not the model. What production-ready means and a four-phase path to a live AI agent.">
+  <meta property="og:title" content="Why Bank AI Projects Stall at Proof of Concept">
+  <meta property="og:description" content="Most bank AI pilots stall on integration and compliance, not the model. What production-ready means and a four-phase path to a live AI agent.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://agentgrowio.github.io/kreatorverse/posts/why-bank-ai-projects-stall-at-proof-of-concept.html">
+  <meta property="article:published_time" content="2026-12-10">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://agentgrowio.github.io/kreatorverse/posts/why-bank-ai-projects-stall-at-proof-of-concept.html">
+  <link rel="stylesheet" href="../css/blog.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Why Bank AI Projects Stall at Proof of Concept", "description": "Most bank AI pilots stall on integration and compliance, not the model. What production-ready means and a four-phase path to a live AI agent.", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "Kreatorverse"}, "publisher": {"@type": "Organization", "name": "Kreatorverse"}, "mainEntityOfPage": "https://agentgrowio.github.io/kreatorverse/posts/why-bank-ai-projects-stall-at-proof-of-concept.html"}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do we need to replace our core banking system before using AI agents?", "acceptedAnswer": {"@type": "Answer", "text": "No. Agents connect to your existing core banking, loan, AML, CRM and data warehouse systems through MCP servers and event-driven workflows, so your systems stay in place."}}, {"@type": "Question", "name": "How do people stay in control of an AI agent's decisions?", "acceptedAnswer": {"@type": "Answer", "text": "Decision boundaries are agreed with your risk and compliance teams during design, and every deployment has human review checkpoints, escalation controls, override paths and readable audit logs."}}, {"@type": "Question", "name": "Which process should a bank automate with an agent first?", "acceptedAnswer": {"@type": "Answer", "text": "Start with high-volume, rules-heavy work where analysts mostly assemble information, such as KYC onboarding, AML alert triage, credit processing or regulatory reporting."}}]}
+  </script>
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <!-- Article Header -->
+  <div class="article-header">
+    <div class="container-narrow">
+      <p class="breadcrumb"><a href="../">&larr; Blog</a> / Strategy</p>
+      <span class="badge badge-strategy">Strategy</span>
+      <h1>Why Bank AI Projects Stall at Proof of Concept</h1>
+      <p class="excerpt-text">Most bank AI pilots stall on integration and compliance, not the model. What production-ready means and a four-phase path to a live AI agent.</p>
+      <div class="meta">
+        <span>Kreatorverse</span>
+        <span>&middot;</span>
+        <span>Dec 10, 2026</span>
+        <span>&middot;</span>
+        <span>6 min read</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Article Body -->
+  <div class="article-body">
+    <div class="container-narrow">
+<h2>Key takeaways</h2>
+<ul>
+<li>Most bank AI pilots fail on integration and compliance, not on the model.</li>
+<li>Production-ready means an agent your risk, compliance and audit teams can sign off on: human checkpoints, override paths and a decision trail a reviewer can follow.</li>
+<li>Agents can sit on top of your core banking, loan and AML systems through MCP servers and event-driven workflows. You do not have to replace them first.</li>
+<li>Start with one ranked use case, agree the decision boundaries with your risk team, then build and scale.</li>
+</ul>
+<p><strong>"We have run three AI pilots this year. Why has none of them reached production?"</strong></p>
+<p>Because a pilot proves that a model can do the work, and production asks a different question: can your bank prove how every decision was made? Pilots are usually built beside your systems and reviewed by the team that built them. Production runs inside your systems and is reviewed by risk, compliance and, later, your auditors and regulator.</p>
+<p>This post explains where AI agent projects in banks, NBFCs and fintechs usually stall, what "production-ready" means in a regulated workflow, and the four-phase path we use to take an agent from idea to live operation.</p>
+<h2>Why do AI projects in banks stall at proof of concept?</h2>
+<p>Two hurdles stop most projects, and neither is the model. The first is integration. A pilot reads from an exported file; a production agent has to read from and write to your core banking system, your loan origination and loan management systems, your AML checks, your CRM and your data warehouse, with the same access controls your staff work under.</p>
+<p>The second is compliance. When governance is reviewed only at go-live, the review finds gaps that need a redesign: who approved this decision, what data the agent saw, and how a person can override it. At that point the pilot budget is spent and the project stops.</p>
+<p>Both hurdles are design problems. They are cheaper to solve in the first sprint than at the end.</p>
+<h2>What does "production-ready" mean for an agent in a bank?</h2>
+<p>An agent is ready for production when the people who will be held accountable for it can sign it off. In practice, that means it has:</p>
+<ul>
+<li><strong>Decision boundaries</strong> agreed with your risk and compliance teams: what the agent may decide, what it may only recommend, and what it must hand to a person.</li>
+<li><strong>Human review checkpoints</strong> at every step where judgement changes the outcome, with escalation controls and an override path.</li>
+<li><strong>Audit-ready logs</strong>: a readable trail of what the agent saw, what it concluded and why, so a reviewer or regulator can follow each decision step by step.</li>
+<li><strong>Connections to your systems of record</strong>, not a copy of your data in a side environment.</li>
+<li><strong>Continuous monitoring</strong>, so you see drift and errors before your customers do.</li>
+<li><strong>A design that follows your regulatory frameworks</strong>, such as RBI, SEBI and the DPDP Act in India, GDPR in Europe and DFSA in Dubai.</li>
+</ul>
+<blockquote>Design the audit trail before you design the agent. If a reviewer cannot follow a decision, it will not reach production.</blockquote>
+<h2>Which work should an agent take on first?</h2>
+<p>Choose high-volume, rules-heavy work where analysts spend their time assembling information rather than judging it. The common starting points in financial services are:</p>
+<ul>
+<li><strong>KYC and onboarding</strong>: collecting documents, validating identity and categorising risk, so your analyst receives a structured case file instead of raw documents.</li>
+<li><strong>AML alert triage</strong>: monitoring transactions against your typology library and assembling the investigation file, so your team works real signals instead of noise.</li>
+<li><strong>Credit processing</strong>: bringing together bureau data, GST filings, bank statements and Account Aggregator feeds, so credit managers spend their time on the borderline cases.</li>
+<li><strong>Regulatory reporting and compliance reviews</strong>: pulling from source systems, reconciling gaps and routing first drafts to your reviewers.</li>
+</ul>
+<p>The right first use case is the one where the gain is clear, the decision boundaries are easy to agree and the data is already in systems you control.</p>
+<h2>How do you take an agent from idea to production?</h2>
+<p>We follow four phases, and each one ends with a decision you can take back to your leadership team.</p>
+<ol>
+<li><strong>Discover.</strong> Map the current processes and rank the opportunities by return: KYC review queues, AML case assembly, credit processing, reporting cycles. You leave with a ranked list and a first target worth building.</li>
+<li><strong>Design.</strong> Define the agent's roles, its decision boundaries and every human review checkpoint, and agree them with your risk and compliance teams before a single integration is scoped.</li>
+<li><strong>Build.</strong> Build the agent from reusable financial-services components, connect it to your systems of record, and instrument the audit trail, the override paths and the documentation at every decision point your regulator cares about.</li>
+<li><strong>Scale.</strong> Extend the patterns that work across business units, products and geographies, with dashboards that show how each agent performs over time.</li>
+</ol>
+<h2>Do you need to replace your core systems first?</h2>
+<p>No. A legacy core is the most common reason banks delay this work, and it is rarely a reason to. Agents can connect to your existing core banking, loan origination, loan management, AML, CRM and data warehouse systems through MCP servers and event-driven workflows. Your systems stay in place, and the agents add a layer of automation on top of them.</p>
+<p>This matters for the business case. A core replacement is a multi-year programme; a first agent on top of your current systems is a contained project with its own sign-off.</p>
+<h2>Questions to ask before you fund the next pilot</h2>
+<ul>
+<li>Which process are we automating, and who signs off the agent's decisions today?</li>
+<li>Have risk and compliance agreed the decision boundaries, or will they first see them at go-live?</li>
+<li>Will the agent read from our systems of record, or from an extract that production will never use?</li>
+<li>Can a reviewer follow any single decision from input to outcome?</li>
+<li>Where does a person step in, and how do they override the agent?</li>
+<li>What will we measure to decide whether to scale it?</li>
+</ul>
+<p>If the answers are unclear, the pilot will likely prove the model works and still stop short of production.</p>
+<h2>What we can tell you, and where it is written</h2>
+<p>Our approach to AI agents for banks, NBFCs, fintechs and insurers is described on our <a href="https://kreatorverse.com/enterprise-ai-agent/">Enterprise AI Agent page</a>, including the results we have published from our deployments: KYC turnaround cut from three days to hours, and compliance reviews reduced from four weeks to four minutes. Who we are and how we work is on our <a href="https://kreatorverse.com/about/">About page</a>. Scope, timelines and cost depend on your use case and systems, so we confirm them for each engagement rather than publish them.</p>
+<h2>Talk to us about your first agent</h2>
+<p>If you have a pilot that stalled, or a process you want to move from manual to agentic, start with a short conversation. Tell us the outcome you need, and we will show you what an agent design for it could look like and what it can take off your team's plate. <a href="https://kreatorverse.com/talk-to-our-experts/">Book a call with the Kreatorverse team</a>, or follow our work on <a href="https://www.linkedin.com/company/kreatorverse">LinkedIn</a>. Our teams work from Pune and Bangalore, with clients across India, the Middle East and Europe.</p>
+<p><em>Kreatorverse, the fintech venture studio. AI agents, digital payments and tokenised assets, built for regulated finance.</em></p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <h3>Do we need to replace our core banking system before using AI agents?</h3>
+      <p>No. Agents connect to your existing core banking, loan, AML, CRM and data warehouse systems through MCP servers and event-driven workflows, so your systems stay in place.</p>
+      <h3>How do people stay in control of an AI agent&#x27;s decisions?</h3>
+      <p>Decision boundaries are agreed with your risk and compliance teams during design, and every deployment has human review checkpoints, escalation controls, override paths and readable audit logs.</p>
+      <h3>Which process should a bank automate with an agent first?</h3>
+      <p>Start with high-volume, rules-heavy work where analysts mostly assemble information, such as KYC onboarding, AML alert triage, credit processing or regulatory reporting.</p>
+    </div>
+  </div>
+
+  <!-- Related reading -->
+  <div class="container-narrow">
+    <div class="internal-links related-posts">
+      <h2>Related reading</h2>
+      <div class="card-grid" id="related-posts"></div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+  <script src="../js/site.js" defer></script>
+
+</body>
+</html>
